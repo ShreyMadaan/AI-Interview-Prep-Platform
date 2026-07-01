@@ -1,0 +1,34 @@
+# Requirement Analysis – AI-Powered Interview Preparation Platform
+
+## Objective
+To design and implement a scalable backend-driven platform that simulates real interview scenarios, integrates AI-powered feedback, and supports technical and behavioral question types.
+
+## Scope
+- Candidate registration and authentication
+- Question bank with difficulty levels and categories
+- Real-time code execution in Docker sandbox (Java, Python, C++)
+- Behavioral question handling with audio/text input
+- AI/NLP feedback for answers
+- Gamification: leaderboard, badges, streaks
+- Admin panel for managing questions and monitoring usage
+
+## Functional Requirements
+- User Management (registration, login, profile)
+- Authentication & Authorization (JWT, role-based access)
+- Question Bank CRUD
+- Code Execution Sandbox
+- Feedback Engine (AI/NLP scoring)
+- Leaderboard & Gamification
+- Admin Controls
+
+## Non-Functional Requirements
+- Scalability (microservices)
+- Security (JWT, role-based access)
+- Maintainability (SOLID principles, design patterns)
+- Performance (Redis caching, optimized DB queries)
+- Usability (clean frontend UI)
+
+## Constraints
+- Free hosting platforms only (Render, Railway, Fly.io)
+- Java 8 compatibility for backend services
+- Open-source libraries for AI/NLP integration
